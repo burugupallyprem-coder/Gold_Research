@@ -2544,5 +2544,24 @@
       "ry_mom": 0.3599999999999999,
       "realized_vol": 0.30643723010130575
     }
+  },
+  {
+    "ts": "2026-12-03T22:05:32.560292+00:00",
+    "date": "2026-12-03",
+    "instrument": "XAU_USD",
+    "price": 3733.425,
+    "nav": 99946.81499999997,
+    "weight": -0.34007784564414795,
+    "prev_units": -9.0,
+    "delta": 0.0,
+    "held_units": -9.0,
+    "champion": "baseline",
+    "mode": "SIM-paper",
+    "features": {
+      "direction": -1.0,
+      "pos_dir": -1.0,
+      "ry_mom": 0.4500000000000002,
+      "realized_vol": 0.29405032195081127
+    }
   }
 ]
