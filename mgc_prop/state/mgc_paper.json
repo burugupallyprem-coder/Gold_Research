@@ -542,13 +542,19 @@
       "status": "in_progress",
       "balance": -2343.0,
       "days": 106
+    },
+    {
+      "utc": "2026-12-05 04:11 UTC",
+      "status": "in_progress",
+      "balance": -2343.0,
+      "days": 107
     }
   ],
-  "last_run": "2026-12-04 01:16 UTC",
+  "last_run": "2026-12-05 04:11 UTC",
   "last_status": {
     "status": "in_progress",
     "reason": "",
-    "days": 106,
+    "days": 107,
     "balance": -2343.0,
     "floor": -2500.0,
     "peak": 0.0,
@@ -558,5 +564,5 @@
     "today_signal": 0.0
   },
   "source": "MGC (Databento GLBX.MDP3)",
-  "last_bar_processed": "2026-12-02"
+  "last_bar_processed": "2026-12-03"
 }
