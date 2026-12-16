@@ -1,17 +1,24 @@
 {
-  "ts": "2026-12-15T16:46:52.570524+00:00",
+  "ts": "2026-12-16T10:12:05.458390+00:00",
   "mode": "SIM-paper",
   "champion": "baseline",
-  "weight": -0.3152852171686033,
-  "price": 3665.98,
-  "nav": 100553.81999999998,
+  "weight": -0.3121780773733579,
+  "price": 3703.68,
+  "nav": 100214.51999999999,
   "current_units": -9.0,
   "order": {
-    "target_units": -9,
-    "delta": 0,
-    "reason": "within tolerance"
+    "target_units": -8,
+    "delta": 1,
+    "reason": "rebalance"
   },
   "result": {
-    "status": "no change"
+    "status": "sim_filled",
+    "ts": "2026-12-16T10:12:05.300223+00:00",
+    "instrument": "XAU_USD",
+    "units": 1,
+    "fill_price": 3703.93,
+    "mark_price": 3703.68,
+    "cash_after": 129843.71,
+    "units_after": -8
   }
 }
