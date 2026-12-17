@@ -1,7 +1,7 @@
 {
-  "cash": 129843.70999999999,
+  "cash": 133501.205,
   "positions": {
-    "XAU_USD": -8
+    "XAU_USD": -9
   },
   "fills": [
     {
@@ -165,6 +165,15 @@
       "mark_price": 3703.68,
       "cash_after": 129843.71,
       "units_after": -8
+    },
+    {
+      "ts": "2026-12-17T06:31:06.324245+00:00",
+      "instrument": "XAU_USD",
+      "units": -1,
+      "fill_price": 3657.495,
+      "mark_price": 3657.745,
+      "cash_after": 133501.2,
+      "units_after": -9
     }
   ]
 }
